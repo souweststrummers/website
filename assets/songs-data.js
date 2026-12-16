@@ -12,10 +12,10 @@ const songsData = [
     "id": "song-2",
     "number": "2.",
     "title": "All Of Me",
-    "artist": "Gerald Marks & Seymour Simons",
+    "artist": "Louis Armstrong",
     "genre": "Jazz /Pop",
     "pdf": "pdfs/2-All-Of-Me-.pdf",
-    "dataName": "2. All Of Me | Gerald Marks & Seymour Simons | Jazz /Pop"
+    "dataName": "2. All Of Me | Louis Armstrong | Jazz /Pop"
   },
   {
     "id": "song-3",
@@ -138,10 +138,10 @@ const songsData = [
     "id": "song-17",
     "number": "17.",
     "title": "Bye Bye Blackbird",
-    "artist": "Ray Henderson",
+    "artist": "Gene Austin",
     "genre": "Jazz/Traditional Pop",
     "pdf": "pdfs/17-Bye-Bye-Blackbird.pdf",
-    "dataName": "17. Bye Bye Blackbird | Ray Henderson | Jazz/Traditional Pop"
+    "dataName": "17. Bye Bye Blackbird | Gene Austin | Jazz/Traditional Pop"
   },
   {
     "id": "song-18",
@@ -255,10 +255,10 @@ const songsData = [
     "id": "song-30",
     "number": "30.",
     "title": "Dirty Old Town",
-    "artist": "Ewan MacColl / The Pogues",
+    "artist": "The Pogues",
     "genre": "Folk",
     "pdf": "pdfs/30-Dirty-Old-Town.pdf",
-    "dataName": "30. Dirty Old Town | Ewan MacColl / The Pogues | Folk"
+    "dataName": "30. Dirty Old Town | The Pogues | Folk"
   },
   {
     "id": "song-31",
@@ -417,10 +417,10 @@ const songsData = [
     "id": "song-50",
     "number": "50.",
     "title": "Hoki Mai",
-    "artist": "Henare Waitoa",
+    "artist": "The Howard Morrison Quartet",
     "genre": "Waiata",
     "pdf": "pdfs/50-Hoki-Mai.pdf",
-    "dataName": "50. Hoki Mai | Henare Waitoa | Waiata"
+    "dataName": "50. Hoki Mai | The Howard Morrison Quartet | Waiata"
   },
   {
     "id": "song-51",
@@ -642,19 +642,19 @@ const songsData = [
     "id": "song-77",
     "number": "77.",
     "title": "Never On A Sunday",
-    "artist": "Manos Hadjidakis",
+    "artist": "Melina Mercouri",
     "genre": "Pop/World",
     "pdf": "pdfs/77-Never-On-A-Sunday.pdf",
-    "dataName": "77. Never On A Sunday | Manos Hadjidakis | Pop/World"
+    "dataName": "77. Never On A Sunday | Melina Mercouri | Pop/World"
   },
   {
     "id": "song-78",
     "number": "78.",
     "title": "Nga Iwi E",
-    "artist": "Aotearoa NZ",
+    "artist": "Aotearoa",
     "genre": "Waiata/Protest",
     "pdf": "pdfs/78-Nga-Iwi-E-.pdf",
-    "dataName": "78. Nga Iwi E learn | Aotearoa NZ | Waiata/Protest"
+    "dataName": "78. Nga Iwi E learn | Aotearoa | Waiata/Protest"
   },
   {
     "id": "song-79",
@@ -1659,10 +1659,10 @@ const songsData = [
     "id": "song-203",
     "number": "203.",
     "title": "Till There Was You",
-    "artist": "The Beatles (from Meredith Willson)",
+    "artist": "The Beatles",
     "genre": "Pop/Standard",
     "pdf": "pdfs/203-Till-There-Was-You.pdf",
-    "dataName": "203. Till There Was You | The Beatles (from Meredith Willson) | Pop/Standard"
+    "dataName": "203. Till There Was You | The Beatles | Pop/Standard"
   },
   {
     "id": "song-204",
@@ -1875,10 +1875,10 @@ const songsData = [
     "id": "song-228",
     "number": "228.",
     "title": "St Peter's Rendevous",
-    "artist": "Sharon O'Neill",
+    "artist": "The Warratahs",
     "genre": "Pop",
     "pdf": "pdfs/228-St-Peter's-Rendevous.pdf",
-    "dataName": "228. St Peter's Rendevous | Sharon O'Neill | Pop"
+    "dataName": "228. St Peter's Rendevous | The Warratahs | Pop"
   },
   {
     "id": "song-229",
@@ -1920,10 +1920,10 @@ const songsData = [
     "id": "song-233",
     "number": "233.",
     "title": "Island Queen",
-    "artist": "Herbs",
+    "artist": "The Nukes",
     "genre": "Pop",
     "pdf": "pdfs/233-Island-Queen.pdf",
-    "dataName": "233. Island Queen | Herbs | Pop"
+    "dataName": "233. Island Queen | The Nukes | Pop"
   },
   {
     "id": "song-234",
