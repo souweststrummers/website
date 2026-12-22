@@ -699,6 +699,10 @@ a.link-nochange:hover {
     margin-left: 8px;
 }
 
+.songs-update-notice div + div {
+    margin-top: 12px;
+}
+
 @media (max-width: 600px) {
     .songs-update-notice a {
         display: block;
