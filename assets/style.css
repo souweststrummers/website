@@ -451,6 +451,11 @@ img {padding-top:10px;}
     border-top: 1px solid #e2e8f0;
     color: #475569;
     font-size: 0.875rem;
+    text-align: center;
+}
+
+.site-footer a {
+    color: inherit;
 }
 
 @media (max-width: 900px) {
